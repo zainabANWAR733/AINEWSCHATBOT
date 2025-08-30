@@ -1,0 +1,9 @@
+fastapi==0.112.2
+uvicorn[standard]==0.30.6
+httpx==0.27.2
+feedparser==6.0.11
+pydantic==2.9.0
+python-dotenv==1.0.1
+openai==1.43.0
+beautifulsoup4==4.12.3 
+ollama==0.3.3
